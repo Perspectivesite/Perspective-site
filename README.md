@@ -5,3 +5,5 @@
 - El sitio web está hecho para concientizar NO para diagnosticarse
 
 ## TODAS LAS CANCIONES SON DOMINIO PUBLICO
+
+### 1.0.0
